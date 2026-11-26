@@ -1,12 +1,12 @@
 
-<h1 align="center">Hi 👋, I'm Nippu Singh</h1>
+<h1 align="center">Hey there! 👋 I'm Nippu Singh</h1>
 
 <h3 align="center">
-Software Engineer | Full-Stack Developer | AI/ML Enthusiast
+Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Problem+Solving+%7C+DSA;Building+Intelligent+Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7B68EE&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Reality;Software+Development+Enthusiast;Full+Stack+Developer;AI+%26+Machine+Learning;Problem+Solving+%7C+DSA;Always+Learning+%26+Growing" />
 </p>
 
 <p align="center">
@@ -23,18 +23,68 @@ Software Engineer | Full-Stack Developer | AI/ML Enthusiast
 
 ---
 
-## 👩‍💻 About Me
+## 💫 About Me
 
-- 🎓 B.Tech Information Technology Student at IGDTUW
-- 💻 Aspiring Software Engineer passionate about building real-world applications.
-- 🌱 Currently strengthening Data Structures & Algorithms using Java.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🚀 Interested in Full-Stack Development and scalable software systems.
-- 💡 Always learning, building and solving problems.
+I'm a B.Tech Information Technology student at Indira Gandhi Delhi Technical University for Women (IGDTUW), passionate about software engineering, problem-solving and emerging technologies.
+
+- 🎓 Pursuing B.Tech in Information Technology at IGDTUW.
+- 💻 Aspiring Software Engineer passionate about building impactful applications.
+- 🚀 Exploring Full-Stack Development and scalable software solutions.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🧠 Strengthening Data Structures & Algorithms using Java.
+- 🌱 Always curious to learn, innovate and build something meaningful.
 
 ---
 
-## 🛠️ Tech Stack
+## 🏆 Achievements & Recognition
+
+- 🎓 **Shooting Stars Foundation Scholar** — Awarded scholarship in recognition of academic potential.
+- 🚀 **Ericsson Hackathon – Nexthon Innovative 2026** — Qualified for Round 2.
+- 🌐 **Algorand University** — Qualified for Stage 2 in a program involving 400,000+ students, with approximately 20,000 participants.
+- 💡 Participated in innovation-driven activities, technical challenges and hackathons.
+
+---
+
+## 💼 Experience & Community Involvement
+
+### IBM Datathon 2026 | Shooting Stars Foundation
+- Volunteered in the IBM Datathon initiative.
+- Contributed to outreach and team-building activities.
+
+### Technical & Student Communities | IGDTUW
+- Involved in student communities and technical initiatives.
+- Interested in public relations, social media, sponsorship and outreach activities.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Manuscript Workflow Management System
+A full-stack workflow management platform designed to streamline manuscript management.
+
+**Tech Stack:** React, Vite, Node.js, Express.js, PostgreSQL
+
+🔗 [View Repository](https://github.com/nippusingh/ccras-project-manuscript)
+
+### 2. Payback AI
+An AI-powered project focused on developing intelligent solutions.
+
+🔗 [View Repository](https://github.com/nippusingh/payback-ai)
+
+### 3. Gemini Pro Chatbot
+An AI chatbot application integrated with Google's Gemini API.
+
+🔗 [View Repository](https://github.com/nippusingh/Gemini-Pro-Chatbot)
+
+### 4. MedSahayog
+An AI-powered healthcare assistance platform combining machine learning and web development.
+
+### 5. Movie Recommendation System
+A recommendation system developed using Python, Flask and Pandas.
+
+---
+
+## ⚙️ Technical Skills
 
 ### Programming Languages
 <p>
@@ -51,67 +101,57 @@ Software Engineer | Full-Stack Developer | AI/ML Enthusiast
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase"/>
 </p>
 
-### AI / ML & Tools
+### AI / ML & Data Science
 <p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,git,github,vscode"/>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn"/>
 </p>
 
----
-
-## 🚀 Featured Projects
-
-### 1. MedSahayog
-AI-powered healthcare assistance platform.
-
-### 2. Manuscript Workflow Management System
-Full-stack application built using React, Node.js, Express and PostgreSQL.
-
-### 3. Payback AI
-Explore my AI-powered project.
-
-### 4. Gemini Pro Chatbot
-AI chatbot powered by Google's Gemini API.
-
-### 5. Movie Recommendation System
-Recommendation system built using Python, Flask and Pandas.
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nippusingh&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=nippusingh&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=nippusingh&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=nippusingh&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nippusingh&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nippusingh&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 🏆 My Coding Journey
+## 🎯 Coding Journey
 
-- 💻 Practicing Data Structures & Algorithms.
-- 🧩 Solving coding problems on LeetCode and GeeksforGeeks.
-- 🚀 Building projects in Full-Stack Development and AI/ML.
-- 📚 Continuously improving problem-solving skills.
+- 💻 Practicing Data Structures & Algorithms using Java.
+- 🧩 Solving problems on LeetCode and GeeksforGeeks.
+- 📈 Improving problem-solving and analytical thinking.
+- 🚀 Building real-world projects.
+- 📚 Continuously exploring new technologies and development tools.
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://github.com/nippusingh">
-    GitHub
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
   </a>
-  &nbsp; • &nbsp;
   <a href="https://linkedin.com/in/YOUR-LINKEDIN">
-    LinkedIn
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
+</p>
+
+<p align="center">
+  <i>"Turning curiosity into code and ideas into impact."</i>
 </p>
 
 <p align="center">
