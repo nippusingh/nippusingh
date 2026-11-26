@@ -10,7 +10,7 @@ Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=7B68EE&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Building+Scalable+Web+Applications;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Reality;Learning.+Building.+Innovating." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=7B68EE&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Building+Full-Stack+Applications;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Reality;Learning.+Building.+Innovating." />
 </p>
 
 <p align="center">
@@ -44,9 +44,9 @@ I enjoy exploring new technologies, developing practical applications and contin
 
 ## 🏆 Achievements & Recognition
 
-- 🎓 **Shooting Stars Foundation Scholar** — Recipient of the SSF Scholarship.
-- 🚀 **Ericsson Hackathon – Nexthon Innovative 2026** — Qualified for Round 2.
-- 🌐 **Algorand University** — Qualified for Stage 2 of the program.
+- 🎓 **Shooting Stars Foundation Scholar** — Awarded the Shooting Stars Foundation Scholarship in recognition of academic potential.
+- 🚀 **Ericsson Hackathon – Nexthon Innovative 2026** — Successfully qualified for Round 2.
+- 🌐 **AlgoUniversity** — Qualified for Stage 2 of the program.
 
 ---
 
